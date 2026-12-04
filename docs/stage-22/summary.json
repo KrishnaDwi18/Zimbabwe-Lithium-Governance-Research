@@ -1,0 +1,89 @@
+{
+  "production": [
+    {
+      "year": 2015,
+      "tonnes": 900,
+      "status": "Earlier year as published"
+    },
+    {
+      "year": 2016,
+      "tonnes": 1000,
+      "status": "Earlier year as published"
+    },
+    {
+      "year": 2017,
+      "tonnes": 800,
+      "status": "Earlier year as published"
+    },
+    {
+      "year": 2018,
+      "tonnes": 1600,
+      "status": "Earlier year as published"
+    },
+    {
+      "year": 2019,
+      "tonnes": 1200,
+      "status": "Earlier year as published"
+    },
+    {
+      "year": 2020,
+      "tonnes": 417,
+      "status": "Earlier year as published"
+    },
+    {
+      "year": 2021,
+      "tonnes": 710,
+      "status": "Estimated"
+    },
+    {
+      "year": 2022,
+      "tonnes": 1030,
+      "status": "Estimated"
+    },
+    {
+      "year": 2023,
+      "tonnes": 14900,
+      "status": "Estimated"
+    },
+    {
+      "year": 2024,
+      "tonnes": 20000,
+      "status": "Estimated"
+    },
+    {
+      "year": 2025,
+      "tonnes": 28000,
+      "status": "Estimated"
+    },
+    {
+      "year": 2026,
+      "tonnes": null,
+      "status": "Not available"
+    }
+  ],
+  "mine_records": {
+    "Sabi Star": 51,
+    "Bikita": 44,
+    "Arcadia": 31,
+    "Sandawana": 26
+  },
+  "justice_records": {
+    "Distributive": 24,
+    "Procedural": 13,
+    "Recognition": 8
+  },
+  "discourse_themes": {
+    "Environmental legitimation": 7,
+    "Resource nationalism and value capture": 6,
+    "Critical perspectives": 2,
+    "Developmental justification": 2,
+    "Economic constraints": 2,
+    "Global value chain control": 2,
+    "Regulatory governance": 1
+  },
+  "discourse": {
+    "excerpts": 22,
+    "actor_labels": 10,
+    "counter_evidence": 5
+  }
+}
