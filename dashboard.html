@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -17,7 +17,7 @@ body{background:radial-gradient(at 5% 24%,#ffebdf,transparent 32rem),radial-grad
 </style>
 <body>
 <a class="skip" href="#main">Skip to dashboard</a>
-<header class="header"><div class="wrap"><a href="./">Zimbabwe Lithium Research</a><nav aria-label="Project navigation"><a href="./#stages">Research stages</a><a href="docs/stage-22/">Public portfolio</a><a href="#evidence">Evidence explorer</a></nav></div></header>
+<header class="header"><div class="wrap"><a href="./">Zimbabwe Lithium Research</a><nav aria-label="Project navigation"><a href="./#stages">Research stages</a><a href="spatial.html">Spatial map</a><a href="docs/stage-22/">Public portfolio</a><a href="#evidence">Evidence explorer</a></nav></div></header>
 <section class="hero"><svg class="facets" viewBox="0 0 700 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" stroke="#a287d1" opacity=".32" fill="none"/></pattern></defs><path d="M0 0H700V260H0Z" fill="url(#grid)"/><g fill="none" stroke="#eaa0d2" stroke-width="1.4"><path d="m219 267 145-237 179-12 176 172-97 80-178-43ZM364 30l80 197L543 18l79 252M219 267 543 18l176 172-275 37-80-197 355 160M364 30l258 240M543 18 300 270l419-80"/></g><g fill="#ffc59e"><circle cx="364" cy="30" r="4"/><circle cx="543" cy="18" r="4"/><circle cx="444" cy="227" r="6"/></g></svg><div class="wrap"><div><p class="kicker">Zimbabwe Lithium Governance</p><h1>Research dashboard</h1></div><p>Follow Zimbabwe’s lithium production, compare evidence across four mines, and explore how communities, regulators, and companies appear in the research.</p></div></section>
 <main id="main" class="wrap">
 <div class="stats" aria-label="Public evidence at a glance"><div><strong id="production-stat">—</strong><span>2025 production estimate · tonnes of contained lithium</span></div><div><strong id="mine-stat">—</strong><span>Records across four mine cases</span></div><div><strong id="justice-stat">—</strong><span>Climate justice records</span></div><div><strong id="discourse-stat">—</strong><span>Coded discourse excerpts</span></div></div>
@@ -28,7 +28,7 @@ body{background:radial-gradient(at 5% 24%,#ffebdf,transparent 32rem),radial-grad
 <div class="filters" id="filters" hidden><label for="status">Production series</label><select id="status"><option value="all">All years</option><option value="published">Earlier published figures</option><option value="estimated">Estimates</option><option value="missing">Unavailable</option></select></div>
 <div class="visual" id="visual"></div><p class="detail" id="detail" aria-live="polite"></p><details class="data"><summary>View chart values as a list</summary><div class="chart" id="chart" aria-label="Chart values"></div></details>
 <a class="download" href="docs/stage-22/summary.json" download>Download public summary data ↓</a></section>
-<aside class="insight"><p class="kicker">Interpreting the evidence</p><h3 id="insight-title">Read estimates in context</h3><p id="insight-body">Select a view to see what its figures measure and where the evidence has limits.</p><a id="insight-link" href="docs/stage-22/methodology.md">Read the methods ↗</a><br><span class="tag" id="stage-link"></span></aside></div>
+<aside class="insight"><p class="kicker">Interpreting the evidence</p><h3 id="insight-title">Read estimates in context</h3><p id="insight-body">Select a view to see what its figures measure and where the evidence has limits.</p><a id="insight-link" href="docs/stage-22/methodology.md">Read the methods ↗</a><br><span class="tag" id="stage-link"></span><p><a href="spatial.html">Explore the QGIS spatial analysis →</a></p></aside></div>
 <section class="links" aria-label="Research workflow and sources"><div><h3><a href="./#stages">Research roadmap ↗</a></h3><p>Follow the project from source validation and SQL analysis to spatial work, discourse coding, Power BI, and planned hypothesis evaluation.</p></div><div><h3><a href="docs/stage-22/">Stage 22 public portfolio ↗</a></h3><p>Inspect the published charts, aggregate data, and methods behind the figures above.</p></div><div><h3><a href="#evidence">Explore the underlying records ↓</a></h3><p>Look up investment, processing, policy events, and evidence records with the original dashboard tools.</p></div></section>
 <section class="panel explorer" id="evidence" aria-labelledby="explorer-title"><p class="kicker">Detailed public records</p><h2 id="explorer-title">Evidence explorer</h2><p class="fine">The earlier public dataset has its own coverage and definitions. Its filtered counts may differ from the aggregate research summary above.</p><details id="embedded"><summary>Open the original evidence explorer here</summary><a href="evidence-explorer.html">Open the explorer in its own page ↗</a><div id="embed-frame"></div></details></section>
 <noscript><p>Interactive charts require JavaScript. <a href="docs/stage-22/">Open the public portfolio</a> or <a href="evidence-explorer.html">open the original explorer</a>.</p></noscript>
@@ -305,5 +305,6 @@ start();
 </script>
 </body>
 </html>
+
 
 
