@@ -27,9 +27,9 @@ body{background:radial-gradient(at 5% 24%,#ffebdf,transparent 32rem),radial-grad
 <div class="grid"><section class="panel" aria-labelledby="view-title"><p class="kicker" id="view-tag">National production</p><h2 id="view-title">How did production change?</h2><p class="fine" id="view-description">Loading the public research summary…</p>
 <div class="filters" id="filters" hidden><label for="status">Production series</label><select id="status"><option value="all">All years</option><option value="published">Earlier published figures</option><option value="estimated">Estimates</option><option value="missing">Unavailable</option></select></div>
 <div class="visual" id="visual"></div><p class="detail" id="detail" aria-live="polite"></p><details class="data"><summary>View chart values as a list</summary><div class="chart" id="chart" aria-label="Chart values"></div></details>
-<p class="fine" id="release-label"></p><a class="download" href="research-data-2026-12-05.json" download>Download chart data ↓</a> · <a class="download" href="data-release.html">Sources and revisions ↗</a></section>
+<p class="fine" id="release-label"></p><a class="download" href="research-data-2026-12-05.json" download>Download chart data ↓</a> · <a class="download" href="data-release.html">Sources and revisions ↗</a><p class="fine" id="production-revision" hidden><a href="data-release.html#production-jump">Why the 2022–2023 production line jumps ↗</a></p></section>
 <aside class="insight"><p class="kicker">How to read this chart</p><h3 id="insight-title">Read estimates in context</h3><p id="insight-body">Select a view to see what its figures measure and where the evidence has limits.</p><a id="insight-link" href="data-release.html#dictionary">Read the data dictionary ↗</a><br><span class="tag" id="stage-link"></span><p><a href="spatial.html">Explore the QGIS spatial analysis →</a></p></aside></div>
-<section class="links" aria-label="Research workflow and sources"><div><h3><a href="./#stages">Research roadmap ↗</a></h3><p>Follow the project from source validation and SQL analysis to spatial work, discourse coding, Power BI, and planned hypothesis evaluation.</p></div><div><h3><a href="docs/stage-22/">Stage 22 public portfolio ↗</a></h3><p>Inspect the published charts, aggregate data, and methods behind the figures above.</p></div><div><h3><a href="#evidence">Explore the underlying records ↓</a></h3><p>Look up investment, processing, policy events, and evidence records with the original dashboard tools.</p></div></section>
+<section class="links" aria-label="Research workflow and sources"><div><h3><a href="./#stages">Research roadmap ↗</a></h3><p>Follow the project from source validation and SQL analysis to spatial work, discourse coding, Power BI, and planned hypothesis evaluation.</p></div><div><h3><a href="docs/stage-22/">Public portfolio ↗</a></h3><p>Inspect the published charts, aggregate data, and methods behind the figures above.</p></div><div><h3><a href="#evidence">Explore the underlying records ↓</a></h3><p>Look up investment, processing, policy events, and evidence records with the original dashboard tools.</p></div></section>
 <section class="panel explorer" id="evidence" aria-labelledby="explorer-title"><p class="kicker">Detailed public records</p><h2 id="explorer-title">Evidence explorer</h2><p class="fine">The earlier public dataset has its own coverage and definitions. Its filtered counts may differ from the aggregate research summary above.</p><details id="embedded"><summary>Open the original evidence explorer here</summary><a href="evidence-explorer.html">Open the explorer in its own page ↗</a><div id="embed-frame"></div></details></section>
 <noscript><p>Interactive charts require JavaScript. <a href="docs/stage-22/">Open the public portfolio</a> or <a href="evidence-explorer.html">open the original explorer</a>.</p></noscript>
 </main><footer class="wrap footer"><a href="./">Back to the research homepage ↑</a></footer>
@@ -53,28 +53,28 @@ const page = {
     description: 'Tonnes of contained lithium. Coral points show estimates. Select a year for its figure, status, and source edition.',
     heading: 'Read estimates in context',
     explanation: 'The 2021–2025 figures are estimates in the public series. The 2026 value is unavailable. Keep national contained lithium separate from mine-level ore, concentrate, capacity, and exports.',
-    stage: 'Stages 18, 21 and 22'
+    stage: 'Reconciled national production'
   },
   mines: {
     tag: 'Comparative case studies', title: 'What evidence do we have for each mine?',
     description: 'Counts of records in the public research summary. Select a mine to see its line of inquiry.',
     heading: 'Coverage varies across the four cases',
     explanation: 'Record counts show the depth of documentation in this snapshot. Use the evidence explorer to compare investment and processing claims by product, unit, and source status.',
-    stage: 'Research foundations and Stages 18–19'
+    stage: 'Mine observation records'
   },
   justice: {
     tag: 'Climate justice', title: 'Which justice questions are documented?',
     description: 'Evidence records grouped by the justice categories used in the public summary.',
     heading: 'Three ways to read community impacts',
     explanation: 'The counts describe the available evidence. Use the categories to check who benefits, who participates in decisions, and whose perspective is missing.',
-    stage: 'Research foundations and Stages 21–22'
+    stage: 'Coded climate justice records'
   },
   discourse: {
     tag: 'Policy discourse', title: 'How is lithium development framed?',
     description: 'Theme frequencies in the coded public sample. Select a theme for its count.',
     heading: 'Look for counter-evidence',
     explanation: 'The 22 excerpts span 10 actor labels and include five flagged for counter-evidence. The sample draws on corporate reports, government and parliamentary records, and university and civil-society research. Compare themes within this selected sample. The counts cannot estimate sector-wide prevalence.',
-    stage: 'Stages 20–22'
+    stage: 'Selected discourse excerpts'
   }
 };
 let data;
@@ -232,6 +232,7 @@ function selectRow(button, row) {
   elements.detail.textContent = row.detail;
 }
 function render() {
+  document.getElementById('production-revision').hidden = current !== 'production';
   const config = page[current];
   elements['view-tag'].textContent = config.tag;
   elements['view-title'].textContent = config.title;
@@ -305,7 +306,7 @@ async function start() {
   const latest = data.production.filter(record => record.tonnes !== null).at(-1);
   document.getElementById('production-stat').textContent = latest ? format.format(latest.tonnes) : '—';
   if (latest) document.querySelector('#production-stat + span').textContent = latest.year + ' · tonnes of contained lithium · ' + latest.status;
-  document.getElementById('release-label').textContent = 'Source snapshot ' + data.release.date + ' · ' + data.release.coverage;
+  document.getElementById('release-label').textContent = 'Source snapshot ' + data.release.date + ' · ' + data.release.coverage.replace('Stage 22 research counts', 'Research evidence counts');
   document.getElementById('mine-stat').textContent = format.format(total(data.mine_records));
   document.getElementById('justice-stat').textContent = format.format(total(data.justice_records));
   document.getElementById('discourse-stat').textContent = format.format(data.discourse.excerpts);
