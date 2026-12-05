@@ -200,12 +200,12 @@ function drawDiscourse(svg, rows) {
   rows.forEach((row, index) => {
     const group = pointGroup(svg, row, index);
     const y = 33 + index * 34;
-    const x = 272 + row.amount * 35;
+    const x = 294 + row.amount * 32;
     const shade = index < 2 ? palette[0] : palette[2];
     svgItem(group, 'rect', { x: 7, y: y - 15, width: 544, height: 30, fill: 'transparent' });
     label(group, 14, y + 5, row.label);
-    svgItem(group, 'line', { x1: 272, x2: 532, y1: y, y2: y, stroke: '#e3d9ee' });
-    svgItem(group, 'line', { x1: 272, x2: x, y1: y, y2: y, stroke: shade, 'stroke-width': 3 });
+    svgItem(group, 'line', { x1: 294, x2: 532, y1: y, y2: y, stroke: '#e3d9ee' });
+    svgItem(group, 'line', { x1: 294, x2: x, y1: y, y2: y, stroke: shade, 'stroke-width': 3 });
     svgItem(group, 'circle', { cx: x, cy: y, r: 7, fill: shade, class: 'mark' });
     label(group, x + 15, y + 5, row.value, { 'font-weight': 800 });
   });
@@ -305,4 +305,5 @@ start();
 </script>
 </body>
 </html>
+
 
