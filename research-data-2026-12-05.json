@@ -1,0 +1,130 @@
+{
+  "production": [
+    {
+      "year": 2015,
+      "tonnes": 900,
+      "status": "Earlier year as published",
+      "source_edition": 2017,
+      "source_url": "https://pubs.usgs.gov/publication/70180197",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2016,
+      "tonnes": 1000,
+      "status": "Earlier year as published",
+      "source_edition": 2018,
+      "source_url": "https://pubs.usgs.gov/publication/70194932",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2017,
+      "tonnes": 800,
+      "status": "Earlier year as published",
+      "source_edition": 2019,
+      "source_url": "https://pubs.usgs.gov/publication/70202434",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2018,
+      "tonnes": 1600,
+      "status": "Earlier year as published",
+      "source_edition": 2020,
+      "source_url": "https://pubs.usgs.gov/publication/mcs2020",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2019,
+      "tonnes": 1200,
+      "status": "Earlier year as published",
+      "source_edition": 2021,
+      "source_url": "https://pubs.usgs.gov/publication/mcs2021",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2020,
+      "tonnes": 417,
+      "status": "Earlier year as published",
+      "source_edition": 2022,
+      "source_url": "https://pubs.usgs.gov/publication/mcs2022",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2021,
+      "tonnes": 710,
+      "status": "Estimated",
+      "source_edition": 2023,
+      "source_url": "https://pubs.usgs.gov/publication/mcs2023",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2022,
+      "tonnes": 1030,
+      "status": "Estimated",
+      "source_edition": 2024,
+      "source_url": "https://pubs.usgs.gov/publication/mcs2024",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2023,
+      "tonnes": 14900,
+      "status": "Estimated",
+      "source_edition": 2025,
+      "source_url": "https://pubs.usgs.gov/publication/mcs2025",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2024,
+      "tonnes": 20000,
+      "status": "Estimated",
+      "source_edition": 2026,
+      "source_url": "https://pubs.usgs.gov/publication/mcs2026",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2025,
+      "tonnes": 28000,
+      "status": "Estimated",
+      "source_edition": 2026,
+      "source_url": "https://pubs.usgs.gov/publication/mcs2026",
+      "verification": "Matched to Zimbabwe row in USGS Lithium table"
+    },
+    {
+      "year": 2026,
+      "tonnes": null,
+      "status": "Not available",
+      "source_edition": null,
+      "source_url": null,
+      "verification": "No value in this series"
+    }
+  ],
+  "mine_records": {
+    "Sabi Star": 51,
+    "Bikita": 44,
+    "Arcadia": 31,
+    "Sandawana": 26
+  },
+  "justice_records": {
+    "Distributive": 24,
+    "Procedural": 13,
+    "Recognition": 8
+  },
+  "discourse_themes": {
+    "Environmental legitimation": 7,
+    "Resource nationalism and value capture": 6,
+    "Critical perspectives": 2,
+    "Developmental justification": 2,
+    "Economic constraints": 2,
+    "Global value chain control": 2,
+    "Regulatory governance": 1
+  },
+  "discourse": {
+    "excerpts": 22,
+    "actor_labels": 10,
+    "counter_evidence": 5
+  },
+  "release": {
+    "date": "2026-12-05",
+    "coverage": "Stage 22 research counts; original USGS production tables checked",
+    "production_unit": "metric tonnes of contained lithium"
+  }
+}

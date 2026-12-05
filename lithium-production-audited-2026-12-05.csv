@@ -1,0 +1,13 @@
+year,tonnes,status,source_edition,source_url,verification
+2015,900,Earlier year as published,2017,https://pubs.usgs.gov/publication/70180197,Matched to Zimbabwe row in USGS Lithium table
+2016,1000,Earlier year as published,2018,https://pubs.usgs.gov/publication/70194932,Matched to Zimbabwe row in USGS Lithium table
+2017,800,Earlier year as published,2019,https://pubs.usgs.gov/publication/70202434,Matched to Zimbabwe row in USGS Lithium table
+2018,1600,Earlier year as published,2020,https://pubs.usgs.gov/publication/mcs2020,Matched to Zimbabwe row in USGS Lithium table
+2019,1200,Earlier year as published,2021,https://pubs.usgs.gov/publication/mcs2021,Matched to Zimbabwe row in USGS Lithium table
+2020,417,Earlier year as published,2022,https://pubs.usgs.gov/publication/mcs2022,Matched to Zimbabwe row in USGS Lithium table
+2021,710,Estimated,2023,https://pubs.usgs.gov/publication/mcs2023,Matched to Zimbabwe row in USGS Lithium table
+2022,1030,Estimated,2024,https://pubs.usgs.gov/publication/mcs2024,Matched to Zimbabwe row in USGS Lithium table
+2023,14900,Estimated,2025,https://pubs.usgs.gov/publication/mcs2025,Matched to Zimbabwe row in USGS Lithium table
+2024,20000,Estimated,2026,https://pubs.usgs.gov/publication/mcs2026,Matched to Zimbabwe row in USGS Lithium table
+2025,28000,Estimated,2026,https://pubs.usgs.gov/publication/mcs2026,Matched to Zimbabwe row in USGS Lithium table
+2026,,Not available,,,No value in this series

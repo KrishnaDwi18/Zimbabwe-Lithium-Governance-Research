@@ -17,7 +17,7 @@ body{background:radial-gradient(at 5% 24%,#ffebdf,transparent 32rem),radial-grad
 </style>
 <body>
 <a class="skip" href="#main">Skip to dashboard</a>
-<header class="header"><div class="wrap"><a href="./">Zimbabwe Lithium Research</a><nav aria-label="Project navigation"><a href="./#stages">Research stages</a><a href="spatial.html">Spatial map</a><a href="docs/stage-22/">Public portfolio</a><a href="#evidence">Evidence explorer</a></nav></div></header>
+<header class="header"><div class="wrap"><a href="./">Zimbabwe Lithium Research</a><nav aria-label="Project navigation"><a href="./#stages">Research stages</a><a href="spatial.html">Spatial map</a><a href="data-release.html">Data release</a><a href="cases.html">Case assessments</a><a href="docs/stage-22/">Public portfolio</a><a href="#evidence">Evidence explorer</a></nav></div></header>
 <section class="hero"><svg class="facets" viewBox="0 0 700 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" stroke="#a287d1" opacity=".32" fill="none"/></pattern></defs><path d="M0 0H700V260H0Z" fill="url(#grid)"/><g fill="none" stroke="#eaa0d2" stroke-width="1.4"><path d="m219 267 145-237 179-12 176 172-97 80-178-43ZM364 30l80 197L543 18l79 252M219 267 543 18l176 172-275 37-80-197 355 160M364 30l258 240M543 18 300 270l419-80"/></g><g fill="#ffc59e"><circle cx="364" cy="30" r="4"/><circle cx="543" cy="18" r="4"/><circle cx="444" cy="227" r="6"/></g></svg><div class="wrap"><div><p class="kicker">Zimbabwe Lithium Governance</p><h1>Research dashboard</h1></div><p>Follow Zimbabwe’s lithium production, compare evidence across four mines, and explore how communities, regulators, and companies appear in the research.</p></div></section>
 <main id="main" class="wrap">
 <div class="stats" aria-label="Public evidence at a glance"><div><strong id="production-stat">—</strong><span>2025 production estimate · tonnes of contained lithium</span></div><div><strong id="mine-stat">—</strong><span>Records across four mine cases</span></div><div><strong id="justice-stat">—</strong><span>Climate justice records</span></div><div><strong id="discourse-stat">—</strong><span>Coded discourse excerpts</span></div></div>
@@ -27,7 +27,7 @@ body{background:radial-gradient(at 5% 24%,#ffebdf,transparent 32rem),radial-grad
 <div class="grid"><section class="panel" aria-labelledby="view-title"><p class="kicker" id="view-tag">National production</p><h2 id="view-title">How did production change?</h2><p class="fine" id="view-description">Loading the public research summary…</p>
 <div class="filters" id="filters" hidden><label for="status">Production series</label><select id="status"><option value="all">All years</option><option value="published">Earlier published figures</option><option value="estimated">Estimates</option><option value="missing">Unavailable</option></select></div>
 <div class="visual" id="visual"></div><p class="detail" id="detail" aria-live="polite"></p><details class="data"><summary>View chart values as a list</summary><div class="chart" id="chart" aria-label="Chart values"></div></details>
-<a class="download" href="docs/stage-22/summary.json" download>Download public summary data ↓</a></section>
+<p class="fine" id="release-label"></p><a class="download" href="research-data-2026-12-05.json" download>Download chart data ↓</a> · <a class="download" href="data-release.html">Sources and revisions ↗</a></section>
 <aside class="insight"><p class="kicker">Interpreting the evidence</p><h3 id="insight-title">Read estimates in context</h3><p id="insight-body">Select a view to see what its figures measure and where the evidence has limits.</p><a id="insight-link" href="docs/stage-22/methodology.md">Read the methods ↗</a><br><span class="tag" id="stage-link"></span><p><a href="spatial.html">Explore the QGIS spatial analysis →</a></p></aside></div>
 <section class="links" aria-label="Research workflow and sources"><div><h3><a href="./#stages">Research roadmap ↗</a></h3><p>Follow the project from source validation and SQL analysis to spatial work, discourse coding, Power BI, and planned hypothesis evaluation.</p></div><div><h3><a href="docs/stage-22/">Stage 22 public portfolio ↗</a></h3><p>Inspect the published charts, aggregate data, and methods behind the figures above.</p></div><div><h3><a href="#evidence">Explore the underlying records ↓</a></h3><p>Look up investment, processing, policy events, and evidence records with the original dashboard tools.</p></div></section>
 <section class="panel explorer" id="evidence" aria-labelledby="explorer-title"><p class="kicker">Detailed public records</p><h2 id="explorer-title">Evidence explorer</h2><p class="fine">The earlier public dataset has its own coverage and definitions. Its filtered counts may differ from the aggregate research summary above.</p><details id="embedded"><summary>Open the original evidence explorer here</summary><a href="evidence-explorer.html">Open the explorer in its own page ↗</a><div id="embed-frame"></div></details></section>
@@ -50,7 +50,7 @@ const justiceFocus = {
 const page = {
   production: {
     tag: 'National production', title: 'How did production change?',
-    description: 'Tonnes of contained lithium. Coral points show estimates. Select a year for its figure and status.',
+    description: 'Tonnes of contained lithium. Coral points show estimates. Select a year for its figure, status, and source edition.',
     heading: 'Read estimates in context',
     explanation: 'The 2021–2025 figures are estimates in the public series. The 2026 value is unavailable. Keep national contained lithium separate from mine-level ore, concentrate, capacity, and exports.',
     stage: 'Stages 18, 21 and 22'
@@ -86,7 +86,7 @@ function displayRows() {
       const type = record.tonnes === null ? 'missing' : record.status === 'Estimated' ? 'estimated' : 'published';
       const value = record.tonnes === null ? 'Unavailable' : format.format(record.tonnes);
       return { label: String(record.year), amount: record.tonnes, value, type,
-        detail: record.tonnes === null ? record.year + ' has no value in the published series.' : record.year + ' · ' + value + ' tonnes of contained lithium · ' + record.status
+        detail: record.tonnes === null ? record.year + ' has no value in the published series.' : record.year + ' · ' + value + ' tonnes of contained lithium · ' + record.status + (record.source_edition ? ' · USGS MCS ' + record.source_edition : '')
       };
     }).filter(row => filter === 'all' || row.type === filter);
   }
@@ -135,9 +135,15 @@ function gridLines(svg, ticks, toY, formatTick) {
 }
 
 function drawProduction(svg, rows) {
-  const x = row => 58 + (Number(row.label) - 2015) * 44;
-  const y = value => 225 - value / 30000 * 181;
-  gridLines(svg, [0, 10000, 20000, 30000], y, value => value ? value / 1000 + 'k' : '0');
+  const years = data.production.map(record => record.year);
+  const first = Math.min(...years);
+  const last = Math.max(...years);
+  const x = row => 58 + (Number(row.label) - first) / Math.max(last - first, 1) * 484;
+  const highest = Math.max(0, ...data.production.map(record => record.tonnes ?? 0));
+  const step = Math.max(1000, Math.ceil(highest / 15000) * 5000);
+  const top = step * 3;
+  const y = value => 225 - value / top * 181;
+  gridLines(svg, [0, step, step * 2, top], y, value => value ? value / 1000 + 'k' : '0');
   const known = rows.filter(row => row.amount !== null);
   const earlier = known.filter(row => row.type === 'published');
   const estimated = known.filter(row => row.type === 'estimated');
@@ -164,8 +170,9 @@ function drawProduction(svg, rows) {
 }
 
 function drawMines(svg, rows) {
-  const y = value => 225 - value * 2.95;
-  gridLines(svg, [0, 20, 40, 60], y, value => value);
+  const step = Math.max(1, Math.ceil(Math.max(...rows.map(row => row.amount), 1) / 3));
+  const y = value => 225 - value / (3 * step) * 177;
+  gridLines(svg, [0, step, 2 * step, 3 * step], y, value => value);
   rows.forEach((row, index) => {
     const x = 72 + index * 121;
     const group = pointGroup(svg, row, index);
@@ -200,7 +207,7 @@ function drawDiscourse(svg, rows) {
   rows.forEach((row, index) => {
     const group = pointGroup(svg, row, index);
     const y = 33 + index * 34;
-    const x = 294 + row.amount * 32;
+    const x = 294 + row.amount / Math.max(1, ...rows.map(item => item.amount)) * 224;
     const shade = index < 2 ? palette[0] : palette[2];
     svgItem(group, 'rect', { x: 7, y: y - 15, width: 544, height: 30, fill: 'transparent' });
     label(group, 14, y + 5, row.label);
@@ -286,7 +293,7 @@ document.getElementById('embedded').addEventListener('toggle', event => {
 });
 async function start() {
   try {
-    const response = await fetch('docs/stage-22/summary.json');
+    const response = await fetch('research-data-2026-12-05.json');
     if (!response.ok) throw new Error('Summary unavailable');
     data = await response.json();
   } catch {
@@ -295,7 +302,10 @@ async function start() {
     return;
   }
   const total = records => Object.values(records).reduce((sum, value) => sum + value, 0);
-  document.getElementById('production-stat').textContent = format.format(data.production.find(record => record.year === 2025).tonnes);
+  const latest = data.production.filter(record => record.tonnes !== null).at(-1);
+  document.getElementById('production-stat').textContent = latest ? format.format(latest.tonnes) : '—';
+  if (latest) document.querySelector('#production-stat + span').textContent = latest.year + ' · tonnes of contained lithium · ' + latest.status;
+  document.getElementById('release-label').textContent = 'Source snapshot ' + data.release.date + ' · ' + data.release.coverage;
   document.getElementById('mine-stat').textContent = format.format(total(data.mine_records));
   document.getElementById('justice-stat').textContent = format.format(total(data.justice_records));
   document.getElementById('discourse-stat').textContent = format.format(data.discourse.excerpts);
