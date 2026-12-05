@@ -1,0 +1,175 @@
+﻿collection,observation_id,mine,observation_period,claim,value,unit,evidence_grade,source_id,source_title,source_url,source_date,page
+Reconciled,ARC-E001,Arcadia,2023,Employee headcount,1377.0,people,Review required,ARC-0156,"Zhejiang Huayou Cobalt Co Ltd - 2023 - Environmental, Social and Governance (ESG) Report (SustainabilityReports.com).pdf",,,62
+Reconciled,ARC-E002,Arcadia,2023,Local employment rate,85.33,%,Review required,ARC-0156,"Zhejiang Huayou Cobalt Co Ltd - 2023 - Environmental, Social and Governance (ESG) Report (SustainabilityReports.com).pdf",,,62
+Reconciled,ARC-E003,Arcadia,2024,Employee headcount,1217.0,people,Review required,ARC-0157,Zhejiang Huayou Cobalt Co Ltd - 2024 - Sustainability Report (SustainabilityReports.com).pdf,,,53
+Reconciled,ARC-E004,Arcadia,2024,Local employment rate,82.0,%,Review required,ARC-0157,Zhejiang Huayou Cobalt Co Ltd - 2024 - Sustainability Report (SustainabilityReports.com).pdf,,,54
+Reconciled,ARC-E005,Arcadia,2025,Employee headcount,1158.0,people,Review required,ARC-0158,Zhejiang Huayou Cobalt Co Ltd - 2025 - Sustainability Report (SustainabilityReports.com).pdf,,,60
+Reconciled,ARC-E006,Arcadia,2025,Local employment rate,88.18,%,Review required,ARC-0158,Zhejiang Huayou Cobalt Co Ltd - 2025 - Sustainability Report (SustainabilityReports.com).pdf,,,61
+Reconciled,ARC-E007,Arcadia,2023,Total project investment,665000000.0,USD,Review required,ARC-0156,"Zhejiang Huayou Cobalt Co Ltd - 2023 - Environmental, Social and Governance (ESG) Report (SustainabilityReports.com).pdf",,,48
+Reconciled,ARC-E008,Arcadia,2023,Ore processing capacity,4500000.0,tonnes/year,Review required,ARC-0156,"Zhejiang Huayou Cobalt Co Ltd - 2023 - Environmental, Social and Governance (ESG) Report (SustainabilityReports.com).pdf",,,48
+Reconciled,ARC-E009,Arcadia,2023,Residents involved in construction since April 2022,2500.0,people,Review required,ARC-0156,"Zhejiang Huayou Cobalt Co Ltd - 2023 - Environmental, Social and Governance (ESG) Report (SustainabilityReports.com).pdf",,,48
+Reconciled,ARC-E010,Arcadia,2023,Mineral resources,61849700.0,tonnes,Review required,ARC-0003,10006227.PDF,,,28
+Reconciled,ARC-E011,Arcadia,2023,Mineral reserves,44477200.0,tonnes,Review required,ARC-0003,10006227.PDF,,,28
+Reconciled,ARC-E012,Arcadia,2023,Reported grade,1.1,%,Review required,ARC-0003,10006227.PDF,,,28
+Reconciled,ARC-E013,Arcadia,2023,Remaining mine life,9.88,years,Review required,ARC-0003,10006227.PDF,,,28
+Reconciled,ARC-E014,Arcadia,2024,Mineral resources,58296800.0,tonnes,Review required,ARC-0007,10903261.PDF,,,26
+Reconciled,ARC-E015,Arcadia,2024,Mineral reserves,40924300.0,tonnes,Review required,ARC-0007,10903261.PDF,,,26
+Reconciled,ARC-E016,Arcadia,2024,Reported grade,1.21,%,Review required,ARC-0007,10903261.PDF,,,26
+Reconciled,ARC-E017,Arcadia,2024,Remaining mine life,9.09,years,Review required,ARC-0007,10903261.PDF,,,26
+Reconciled,ARC-E018,Arcadia,2024,Concentrate shipments,400000.0,tonnes,Review required,ARC-0007,10903261.PDF,,,11
+Reconciled,ARC-E019,Arcadia,2024,Concentrate shipments year-on-year growth,41.0,%,Review required,ARC-0007,10903261.PDF,,,11
+Reconciled,ARC-E020,Arcadia,2025,Lithium sulphate project capacity,50000.0,tonnes/year,Review required,ARC-0007,10903261.PDF,,,11
+Reconciled,ARC-E021,Arcadia,2025,Road upgrade investment,750000.0,USD,Review required,ARC-0158,Zhejiang Huayou Cobalt Co Ltd - 2025 - Sustainability Report (SustainabilityReports.com).pdf,,,15
+Reconciled,ARC-E022,Arcadia,2025,Road upgraded,8.0,km,Review required,ARC-0158,Zhejiang Huayou Cobalt Co Ltd - 2025 - Sustainability Report (SustainabilityReports.com).pdf,,,15
+Reconciled,ARC-E023,Arcadia,2025,ATZ local applicants,214.0,people,Review required,ARC-0158,Zhejiang Huayou Cobalt Co Ltd - 2025 - Sustainability Report (SustainabilityReports.com).pdf,,,52
+Reconciled,ARC-E024,Arcadia,2025,ATZ candidates hired,166.0,people,Review required,ARC-0158,Zhejiang Huayou Cobalt Co Ltd - 2025 - Sustainability Report (SustainabilityReports.com).pdf,,,52
+Reconciled,OBS_001,Arcadia,2021,Ore_Reserve_JORC,42300000.0,tonnes,Review required,,,,,Table p. 2
+Reconciled,OBS_002,Arcadia,2022,Acquisition_Price_Paid,422000000.0,USD,Review required,ARC-0070,GCI-Zimbabwe-Lithium-2026-FIN.pdf,,,Table 5 / p. 38
+Reconciled,OBS_003,Arcadia,2023,Capex_Spent_Reported,300000000.0,USD,Review required,,,,,Full article
+Reconciled,OBS_005,Arcadia,2025,Employment_Direct_Local,2000.0,employees,Review required,ARC-0070,GCI-Zimbabwe-Lithium-2026-FIN.pdf,,,p. 53
+Reconciled,OBS_006,Arcadia,2025,Capex_Spent_Sulphate_Plant,400000000.0,USD,Review required,WEB-011,SMM MMCZ sulphate exports,https://news.metal.com/newscontent/B3T4NBRCQBVCBP4M27CTCLUBCJKEDN4W6Q6XZWI-smm-news-mineral-sales-through-mmcz-more-than-double-to-5-billion,,Full article
+Reconciled,OBS_007,Arcadia,2025,Lithium_Sulphate_Capacity_SMM,50000.0,tonnes/year,Review required,WEB-011,SMM MMCZ sulphate exports,https://news.metal.com/newscontent/B3T4NBRCQBVCBP4M27CTCLUBCJKEDN4W6Q6XZWI-smm-news-mineral-sales-through-mmcz-more-than-double-to-5-billion,,Full article
+Reconciled,OBS_007B,Arcadia,2025,Lithium_Sulphate_Capacity_Alt,60000.0,tonnes/year,Review required,,,,,Full article
+Reconciled,BIK-001,Bikita,2022,Mineral resource ore,65419300.00000001,tonnes,Review required,ARC-0050,9111139.PDF,,,22
+Reconciled,BIK-002,Bikita,2022,Mineral resource LCE,1837800.0,tonnes LCE,Review required,ARC-0050,9111139.PDF,,,22
+Reconciled,BIK-003,Bikita,2023,Mineral resource ore,113351700.0,tonnes,Review required,ARC-0005,10095109.PDF,,,26
+Reconciled,BIK-004,Bikita,2023,Mineral resource LCE,2884700.0,tonnes LCE,Review required,ARC-0005,10095109.PDF,,,26
+Reconciled,BIK-005,Bikita,2024,Mineral resource ore,107419400.0,tonnes,Review required,ARC-0008,10969310.PDF,,,26
+Reconciled,BIK-006,Bikita,2024,Mineral resource LCE,2708500.0,tonnes LCE,Review required,ARC-0008,10969310.PDF,,,26
+Reconciled,BIK-007,Bikita,2025,Mineral resource ore,124093900.0,tonnes,Review required,ARC-0015,12073583.PDF,,,18
+Reconciled,BIK-008,Bikita,2025,Mineral resource LCE,2924000.0,tonnes LCE,Review required,ARC-0015,12073583.PDF,,,18
+Reconciled,BIK-009,Bikita,2026 H1,Mineral resource ore,121078800.0,tonnes,Review required,ARC-0019,12525444.PDF,,,24
+Reconciled,BIK-010,Bikita,2026 H1,Mineral resource LCE,2844200.0,tonnes LCE,Review required,ARC-0019,12525444.PDF,,,24
+Reconciled,BIK-011,Bikita,2022,Base acquisition consideration,180000000.0,USD,Review required,ARC-0050,9111139.PDF,,,76
+Reconciled,BIK-012,Bikita,2022,Waste stripping adjustment,2674300.0,USD,Review required,ARC-0050,9111139.PDF,,,76
+Reconciled,BIK-013,Bikita,2022,Working capital adjustment,3598100.0,USD,Review required,ARC-0050,9111139.PDF,,,76
+Reconciled,BIK-014,Bikita,2022,Ownership acquired,100.0,%,Review required,ARC-0050,9111139.PDF,,,76
+Reconciled,BIK-015,Bikita,2022,Existing ore processing capacity,700000.0,tonnes/year,Review required,ARC-0050,9111139.PDF,,,17
+Reconciled,BIK-016,Bikita,2023,Expanded ore processing capacity,4000000.0,tonnes/year,Review required,ARC-0004,10095093.PDF,,,6
+Reconciled,BIK-017,Bikita,2025,Spodumene concentrate nominal annual output,300000.0,tonnes/year,Review required,ARC-0015,12073583.PDF,,,9
+Reconciled,BIK-018,Bikita,2025,Chemical-grade petalite nominal annual output,300000.0,tonnes/year,Review required,ARC-0015,12073583.PDF,,,9
+Reconciled,BIK-019,Bikita,2023,Cumulative 2 Mt/year construction expenditure,1003731506.86,CNY,Review required,ARC-0005,10095109.PDF,,,194
+Reconciled,BIK-020,Bikita,2024,Cumulative 2 Mt/year construction expenditure,1229955114.54,CNY,Review required,ARC-0008,10969310.PDF,,,176
+Reconciled,BIK-021,Bikita,2026 H1,Cumulative 2 Mt/year construction expenditure,1273760051.41,CNY,Review required,ARC-0019,12525444.PDF,,,148
+Reconciled,BIK-022,Bikita,2024,Environmental governance and protection expenditure,8383699.999999999,USD,Review required,ARC-0008,10969310.PDF,,,89
+Reconciled,BIK-023,Bikita,2024,Solar installed capacity,16.5,MW,Review required,ARC-0008,10969310.PDF,,,30
+Reconciled,BIK-024,Bikita,2026 H1,Solar electricity generated,13000000.0,kWh,Review required,ARC-0019,12525444.PDF,,,56
+Reconciled,BIK-025,Bikita,2023,Community water supplied,190580.33,tonnes,Review required,ARC-0004,10095093.PDF,,,21
+Reconciled,BIK-026,Bikita,2023,Transmission project investment,22000000.0,USD,Review required,ARC-0004,10095093.PDF,,,21
+Reconciled,BIK-027,Bikita,2023,Local supplier share,75.0,%,Review required,ARC-0004,10095093.PDF,,,24
+Reconciled,BIK-028,Bikita,2023,Local material procurement spending share,70.0,%,Review required,ARC-0004,10095093.PDF,,,24
+Reconciled,BIK-029,Bikita,2024,Zimbabwe procurement spending share,41.67,%,Review required,ARC-0009,10969312.PDF,,,52
+Reconciled,BIK-030,Bikita,2024,Local employment opportunities created cumulatively,2550.0,jobs,Review required,ARC-0009,10969312.PDF,,,48
+Reconciled,BIK-031,Bikita,2024,Zimbabwean workers reported,1078.0,people,Review required,ARC-0009,10969312.PDF,,,48
+Reconciled,BIK-032,Bikita,2024,Local community share of workers,80.0,%,Review required,ARC-0009,10969312.PDF,,,39
+Reconciled,BIK-033,Bikita,2022 pre-acquisition,Registered employees,250.0,people,Review required,ARC-0009,10969312.PDF,,,48
+Reconciled,BIK-034,Bikita,2025,Local employment opportunities,2500.0,jobs,Review required,ARC-0014,12073567.PDF,,,63
+Reconciled,BIK-035,Bikita,2025,Mean resource grade,0.95,% Li2O,Review required,ARC-0015,12073583.PDF,,,18
+Reconciled,BIK-036,Bikita,2026 H1,Mean resource grade,0.95,% Li2O,Review required,ARC-0019,12525444.PDF,,,24
+Reconciled,OBS_009,Bikita,2022,Employment_Direct,320.0,employees,Review required,,,,,Full article
+Reconciled,OBS_010,Bikita,2023,Capex_Spent_Expansion,300000000.0,USD,Review required,ARC-0070,GCI-Zimbabwe-Lithium-2026-FIN.pdf,,,p. 70 (Reuters 2023c)
+Reconciled,OBS_010C,Bikita,2023,Spodumene_Concentrate_Capacity,300000.0,tonnes/year,Review required,,,,,Full article
+Reconciled,OBS_010D,Bikita,2023,Petalite_Concentrate_Capacity,300000.0,tonnes/year,Review required,,,,,Full article
+Reconciled,OBS_011,Bikita,2025,Concentrate_Exports,300000.0,tonnes,Review required,,,,,Full article
+Reconciled,OBS_012,Bikita,2026,Employment_Direct,1407.0,employees,Review required,,,,,Full article
+Reconciled,OBS_013,Bikita,2026,Tax_Contribution_Q3,80000000.0,USD,"Secondary report, conditional",WEB-006,Mining Zimbabwe Bikita Q3 taxes,https://miningzimbabwe.com/bikita-reports-us80m-q3-tax-contribution-as-lithium-prices-surge/,,Full article
+Reconciled,OBS_014,Bikita,2026,Capex_Committed,400000000.0,USD,Review required,,,,,Full article
+Reconciled,NEW-SABI-001,Sabi Star,2026,Planned sulphate production capacity,75000.0,tonnes/year,"Plan or reported claim, conditional",WEB-004,Chengxin exchange filing 2026-072,https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-25/61de484a-02fa-47a6-9861-3d0477fba230.PDF,,Article / filing
+Reconciled,NEW-SABI-002,Sabi Star,2026,Planned construction duration,19.0,months,"Plan or reported claim, conditional",WEB-010,EnergyTrend Chengxin planned plants,https://www.energytrend.com/news/20260825-52016.html,,Article / filing
+Reconciled,OBS_015,Sabi Star,2021,Acquisition_Price_Paid,76500000.0,USD,Review required,ARC-0060,Bericht-CNRG-Lithium-Report-Englisch (1).pdf,,,p. 38 / p. 4
+Reconciled,OBS_015,Sabi Star,2021,Acquisition_Price_Paid,76500000.0,USD,Review required,ARC-0070,GCI-Zimbabwe-Lithium-2026-FIN.pdf,,,p. 38 / p. 4
+Reconciled,OBS_017,Sabi Star,2024,Employment_Direct,450.0,employees,Review required,ARC-0060,Bericht-CNRG-Lithium-Report-Englisch (1).pdf,,,p. 30 (fn 23) / p. 46
+Reconciled,OBS_017,Sabi Star,2024,Employment_Direct,450.0,employees,Review required,ARC-0070,GCI-Zimbabwe-Lithium-2026-FIN.pdf,,,p. 30 (fn 23) / p. 46
+Reconciled,OBS_018,Sabi Star,2024,Power_Generation_Capacity,15.0,MW,Review required,ARC-0070,GCI-Zimbabwe-Lithium-2026-FIN.pdf,,,p. 24
+Reconciled,OBS_019,Sabi Star,2026,Capex_Planned_Announced,243530000.0,USD,Plan or announcement,WEB-004,Chengxin exchange filing 2026-072,https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-08-25/61de484a-02fa-47a6-9861-3d0477fba230.PDF,,Full article
+Reconciled,OBS_019,Sabi Star,2026,Capex_Planned_Announced,243530000.0,USD,Plan or announcement,WEB-010,EnergyTrend Chengxin planned plants,https://www.energytrend.com/news/20260825-52016.html,,Full article
+Reconciled,SABI-001,Sabi Star,2021,Ore processing capacity,900000.0,tonnes/year,Review required,ARC-0044,7926147.PDF,,,18
+Reconciled,SABI-002,Sabi Star,2021,Concentrate capacity,200000.0,tonnes/year,Review required,ARC-0044,7926147.PDF,,,18
+Reconciled,SABI-003,Sabi Star,2022,Ore processing capacity,900000.0,tonnes/year,Review required,ARC-0048,8868659.PDF,,,23
+Reconciled,SABI-004,Sabi Star,2022,Concentrate capacity,200000.0,tonnes/year,Review required,ARC-0048,8868659.PDF,,,23
+Reconciled,SABI-005,Sabi Star,2023,Ore processing capacity,900000.0,tonnes/year,Review required,ARC-0052,9904575.PDF,,,16
+Reconciled,SABI-006,Sabi Star,2023,Concentrate capacity,200000.0,tonnes/year,Review required,ARC-0052,9904575.PDF,,,16
+Reconciled,SABI-007,Sabi Star,2024,Ore processing capacity,990000.0,tonnes/year,Review required,ARC-0006,10801007.PDF,,,21
+Reconciled,SABI-008,Sabi Star,2024,Concentrate capacity,290000.0,tonnes/year,Review required,ARC-0006,10801007.PDF,,,21
+Reconciled,SABI-009,Sabi Star,2025,Ore processing capacity,990000.0,tonnes/year,Review required,ARC-0011,12030695.PDF,,,11
+Reconciled,SABI-010,Sabi Star,2025,Concentrate capacity,290000.0,tonnes/year,Review required,ARC-0011,12030695.PDF,,,11
+Reconciled,SABI-011,Sabi Star,2026 H1,Ore processing capacity,990000.0,tonnes/year,Review required,ARC-0018,12525439.PDF,,,12
+Reconciled,SABI-012,Sabi Star,2026 H1,Concentrate capacity,290000.0,tonnes/year,Review required,ARC-0018,12525439.PDF,,,12
+Reconciled,SABI-013,Sabi Star,2021,Initial contracted stake,51.0,%,Review required,ARC-0044,7926147.PDF,,,18
+Reconciled,SABI-014,Sabi Star,2021,Agreed investment amount,490104900.0,CNY,Review required,ARC-0044,7926147.PDF,,,35
+Reconciled,SABI-015,Sabi Star,2021,Initial transfer completed,10.0,%,Review required,ARC-0044,7926147.PDF,,,35
+Reconciled,SABI-016,Sabi Star,2021,Mining claims,40.0,count,Review required,ARC-0044,7926147.PDF,,,18
+Reconciled,SABI-017,Sabi Star,2021,Claims with resources,5.0,count,Review required,ARC-0044,7926147.PDF,,,18
+Reconciled,SABI-018,Sabi Star,2021,Claims in exploration preparation,35.0,count,Review required,ARC-0044,7926147.PDF,,,18
+Reconciled,SABI-019,Sabi Star,2021,Contained Li2O resources,88500.0,tonnes Li2O,Review required,ARC-0044,7926147.PDF,,,18
+Reconciled,SABI-020,Sabi Star,2021,Average Li2O grade,1.98,%,Review required,ARC-0044,7926147.PDF,,,18
+Reconciled,SABI-021,Sabi Star,2024,Total assets,1586520000.0,CNY,Review required,ARC-0006,10801007.PDF,,,33–34
+Reconciled,SABI-022,Sabi Star,2024,Net assets,496000000.0,CNY,Review required,ARC-0006,10801007.PDF,,,33–34
+Reconciled,SABI-023,Sabi Star,2024,Revenue,784580000.0,CNY,Review required,ARC-0006,10801007.PDF,,,33–34
+Reconciled,SABI-024,Sabi Star,2024,Operating profit,271390000.0,CNY,Review required,ARC-0006,10801007.PDF,,,33–34
+Reconciled,SABI-025,Sabi Star,2024,Net profit,267810000.0,CNY,Review required,ARC-0006,10801007.PDF,,,33–34
+Reconciled,SABI-026,Sabi Star,2025,Total assets,1411512326.75,CNY,Review required,ARC-0011,12030695.PDF,,,35
+Reconciled,SABI-027,Sabi Star,2025,Net assets,581800714.87,CNY,Review required,ARC-0011,12030695.PDF,,,35
+Reconciled,SABI-028,Sabi Star,2025,Revenue,1033861330.24,CNY,Review required,ARC-0011,12030695.PDF,,,35
+Reconciled,SABI-029,Sabi Star,2025,Operating profit,149553611.37,CNY,Review required,ARC-0011,12030695.PDF,,,35
+Reconciled,SABI-030,Sabi Star,2025,Net profit,100733314.1,CNY,Review required,ARC-0011,12030695.PDF,,,35
+Reconciled,SABI-031,Sabi Star,2026 H1,Total assets,1554353996.92,CNY,Review required,ARC-0018,12525439.PDF,,,23
+Reconciled,SABI-032,Sabi Star,2026 H1,Net assets,757185835.51,CNY,Review required,ARC-0018,12525439.PDF,,,23
+Reconciled,SABI-033,Sabi Star,2026 H1,Revenue,394427723.52,CNY,Review required,ARC-0018,12525439.PDF,,,23
+Reconciled,SABI-034,Sabi Star,2026 H1,Operating profit,173005418.2,CNY,Review required,ARC-0018,12525439.PDF,,,23
+Reconciled,SABI-035,Sabi Star,2026 H1,Net profit,172948445.97,CNY,Review required,ARC-0018,12525439.PDF,,,23
+Reconciled,SABI-036,Sabi Star,2022,Anticipated jobs lower,500.0,people,Review required,ARC-0001,002240_盛新锂能_2023-03-07_盛新锂能：2022年度环境、社会及治理（ESG）报告.pdf,,,10
+Reconciled,SABI-037,Sabi Star,2022,Anticipated jobs upper,600.0,people,Review required,ARC-0001,002240_盛新锂能_2023-03-07_盛新锂能：2022年度环境、社会及治理（ESG）报告.pdf,,,10
+Reconciled,SABI-038,Sabi Star,2023,Local employment rate,87.0,%,Review required,ARC-0053,9904597.PDF,,,19
+Reconciled,SABI-039,Sabi Star,2024,Local employment rate,86.0,%,Review required,ARC-0239,盛新锂能2024年度环境、社会和公司治理报告.pdf,,,36
+Reconciled,SABI-040,Sabi Star,2024,Local procurement rate,40.56,%,Review required,ARC-0239,盛新锂能2024年度环境、社会和公司治理报告.pdf,,,34
+Reconciled,SABI-041,Sabi Star,2024,Drought relief households,600.0,households,Review required,ARC-0239,盛新锂能2024年度环境、社会和公司治理报告.pdf,,,36
+Reconciled,SABI-042,Sabi Star,2024,Community gardens,4.0,count,Review required,ARC-0239,盛新锂能2024年度环境、社会和公司治理报告.pdf,,,36
+Reconciled,SABI-043,Sabi Star,2023,Reservoir planned storage,1250000000.0,litres,Review required,ARC-0053,9904597.PDF,,,15
+Reconciled,SABI-044,Sabi Star,2024,Emergency drills,18.0,count,Review required,ARC-0239,盛新锂能2024年度环境、社会和公司治理报告.pdf,,,11
+Reconciled,SABI-045,Sabi Star,2025,Donation amount,1650.0,USD,Review required,ARC-0012,12030717.PDF,,,40
+Reconciled,NEW-SD-001,Sandawana,2026,Concentrator design ore capacity,3000000.0,tonnes/year,"Plan or reported claim, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Article / filing
+Reconciled,NEW-SD-002,Sandawana,2026,Concentrate design capacity,600000.0,tonnes/year,"Plan or reported claim, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Article / filing
+Reconciled,NEW-SD-003,Sandawana,2026,Infrastructure investment requirement,36000000.0,USD,"Plan or reported claim, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Article / filing
+Reconciled,NEW-SD-004,Sandawana,2026,Ore stockpile lower bound,600000.0,tonnes,"Plan or reported claim, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Article / filing
+Reconciled,NEW-SD-005,Sandawana,2026,Stockpile estimated market value lower estimate,8000000.0,USD,"Plan or reported claim, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Article / filing
+Reconciled,NEW-SD-006,Sandawana,2026,Stockpile estimated market value upper estimate,14000000.0,USD,"Plan or reported claim, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Article / filing
+Reconciled,OBS_020,Sandawana,2023,Employment_Direct,1000.0,employees,Review required,ARC-0060,Bericht-CNRG-Lithium-Report-Englisch (1).pdf,,,p. 22
+Reconciled,OBS_021,Sandawana,2025,Ore_Mined_FY2025,343000.0,tonnes,"Secondary report, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Full article
+Reconciled,OBS_022,Sandawana,2025,Concentrate_Production_FY2025,73000.0,tonnes,"Secondary report, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Full article
+Reconciled,OBS_023,Sandawana,2026,Ore_Mined_FY2026_Forecast,1800000.0,tonnes,"Secondary report, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Full article
+Reconciled,OBS_024,Sandawana,2026,Concentrate_Production_FY2026_Forecast,162000.0,tonnes,"Secondary report, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Full article
+Reconciled,OBS_025,Sandawana,2026,Cumulative_Export_Proceeds,117300000.0,USD,"Secondary report, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Full article
+Reconciled,OBS_026,Sandawana,2026,Capex_Committed,250000000.0,USD,"Secondary report, conditional",WEB-003,Mining Zimbabwe Sandawana CEO disclosure,https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,,Full article
+Reconciled,SD-Q001,Sandawana,2023,Ore extracted and stockpiled,1000000.0,tonnes,Review required,ARC-0082,Kuvimba-Mining-House-Web-08202024.pdf,,,1
+Reconciled,SD-Q002,Sandawana,2023,Stockpile estimated market value,126000000.0,USD,Review required,ARC-0082,Kuvimba-Mining-House-Web-08202024.pdf,,,1
+Reconciled,SD-Q003,Sandawana,2024 snapshot,Deposit geographical extent,21.0,km,Review required,ARC-0082,Kuvimba-Mining-House-Web-08202024.pdf,,,1
+Reconciled,SD-Q004,Sandawana,2024-12-31,Mutapa shareholding,63.0,%,Review required,ARC-0084,MIF-2024-Annual-Report-final-05-01-2026.pdf,,,123
+Reconciled,SD-Q005,Sandawana,2023-12-13,Stake financed,35.0,%,Review required,ARC-0084,MIF-2024-Annual-Report-final-05-01-2026.pdf,,,131
+Reconciled,SD-Q006,Sandawana,2023-12-13,Government loan principal,1133341955.0,USD,Review required,ARC-0084,MIF-2024-Annual-Report-final-05-01-2026.pdf,,,131
+Reconciled,SD-Q007,Sandawana,2023-12-13,Treasury bills face value,1921143397.57,USD,Review required,ARC-0084,MIF-2024-Annual-Report-final-05-01-2026.pdf,,,131
+Reconciled,SD-Q008,Sandawana,2023-12-13,Loan interest,5.0,%,Review required,ARC-0084,MIF-2024-Annual-Report-final-05-01-2026.pdf,,,131
+Reconciled,SD-Q009,Sandawana,2023-12-13,Loan repayment period,10.0,years,Review required,ARC-0084,MIF-2024-Annual-Report-final-05-01-2026.pdf,,,131
+Reconciled,SD-Q010,Sandawana,2023-12-13,Grace period,5.0,years,Review required,ARC-0084,MIF-2024-Annual-Report-final-05-01-2026.pdf,,,131
+Reconciled,SD-Q011,Sandawana,2024 report,Investment mobilisation intention,950000000.0,USD,Review required,ARC-0084,MIF-2024-Annual-Report-final-05-01-2026.pdf,,,48
+Reconciled,SD-Q012,Sandawana,2025 fieldwork,Survey respondents,35.0,people,Review required,ARC-0070,GCI-Zimbabwe-Lithium-2026-FIN.pdf,,,15
+Reconciled,SD-Q013,Sandawana,2025 fieldwork,Positive responses on jobs and services,26.0,%,Review required,ARC-0070,GCI-Zimbabwe-Lithium-2026-FIN.pdf,,,46
+Archived case citation,OBS_005,Arcadia-Huayou Cobalt,2025,Employment Direct Local,2000.0,employees,Single-source claim,SRC_01,"Musasike, T., Radomski, J., Chidhawu, T., Mtegha, H., & Chinyanga, E. R. (2026). Leveraging Transition Mineral Extraction for Zimbabwe's Socioeconomic Development: The Case of Lithium. Boston University Global Development Policy Center.",https://www.bu.edu/gdp/files/2026/03/GCI-Zimbabwe-Lithium-2026-FIN.pdf,2026-03-05,p. 53
+Archived case citation,OBS_006,Arcadia-Huayou Cobalt,2025,Capex Spent Sulphate Plant,400000000.0,USD,Corroborated,SRC_08,"FurtherAfrica. (2026, October 13). Zimbabwe lithium export ban locks in 2027.",https://furtherafrica.com/2026/10/13/zimbabwe-lithium-export-ban-locks-in-2027/,2026-10-13,Full article
+Archived case citation,OBS_006,Arcadia-Huayou Cobalt,2025,Capex Spent Sulphate Plant,400000000.0,USD,Corroborated,SRC_32,"Shanghai Metals Market (SMM) citing MMCZ. (2026, November 9). Arcadia Lithium Sulphate Plant Completion (Oct 2025), 50,000 tpa Capacity, and Apr-Sep 2026 Exports (33,000 t).",,2026-11-09,Full article
+Archived case citation,OBS_007C,Arcadia-Huayou Cobalt,2026,Lithium Sulphate Exports Apr Sep,33000.0,tonnes,Single-source claim,SRC_32,"Shanghai Metals Market (SMM) citing MMCZ. (2026, November 9). Arcadia Lithium Sulphate Plant Completion (Oct 2025), 50,000 tpa Capacity, and Apr-Sep 2026 Exports (33,000 t).",,2026-11-09,Full report
+Archived case citation,OBS_010B,Bikita Minerals,2023,Ore Processing Capacity,4000000.0,tonnes/year,Corroborated,SRC_01,"Musasike, T., Radomski, J., Chidhawu, T., Mtegha, H., & Chinyanga, E. R. (2026). Leveraging Transition Mineral Extraction for Zimbabwe's Socioeconomic Development: The Case of Lithium. Boston University Global Development Policy Center.",https://www.bu.edu/gdp/files/2026/03/GCI-Zimbabwe-Lithium-2026-FIN.pdf,2026-03-05,Full article
+Archived case citation,OBS_010B,Bikita Minerals,2023,Ore Processing Capacity,4000000.0,tonnes/year,Corroborated,SRC_10,"Mining Zimbabwe. (2026, September 25). Bikita Targets US$900 Million in Beneficiation Investment by 2027.",https://miningzimbabwe.com/bikita-targets-us900-million-in-beneficiation-investment-by-2027/,2026-09-25,Full article
+Archived case citation,OBS_010C,Bikita Minerals,2023,Spodumene Concentrate Capacity,300000.0,tonnes/year,Corroborated,SRC_10,"Mining Zimbabwe. (2026, September 25). Bikita Targets US$900 Million in Beneficiation Investment by 2027.",https://miningzimbabwe.com/bikita-targets-us900-million-in-beneficiation-investment-by-2027/,2026-09-25,Full article
+Archived case citation,OBS_010D,Bikita Minerals,2023,Petalite Concentrate Capacity,300000.0,tonnes/year,Corroborated,SRC_10,"Mining Zimbabwe. (2026, September 25). Bikita Targets US$900 Million in Beneficiation Investment by 2027.",https://miningzimbabwe.com/bikita-targets-us900-million-in-beneficiation-investment-by-2027/,2026-09-25,Full article
+Archived case citation,OBS_011,Bikita Minerals,2025,Concentrate Exports,300000.0,tonnes,Single-source claim,SRC_10,"Mining Zimbabwe. (2026, September 25). Bikita Targets US$900 Million in Beneficiation Investment by 2027.",https://miningzimbabwe.com/bikita-targets-us900-million-in-beneficiation-investment-by-2027/,2026-09-25,Full article
+Archived case citation,OBS_012,Bikita Minerals,2026,Employment Direct,1407.0,employees,Single-source claim,SRC_10,"Mining Zimbabwe. (2026, September 25). Bikita Targets US$900 Million in Beneficiation Investment by 2027.",https://miningzimbabwe.com/bikita-targets-us900-million-in-beneficiation-investment-by-2027/,2026-09-25,Full article
+Archived case citation,OBS_016,Sabi Star Lithium-Tantalum Mine,2023,Ore Processing Capacity,900000.0,tonnes/year,Corroborated,SRC_02,"Grand, Z. S. (2024). Report on the Socio-Economic and Environmental Impacts of Lithium Extraction in Zimbabwe. Harare: Centre for Natural Resource Governance (CNRG).",https://cnrgzim.org/wp-content/uploads/2025/09/Bericht-CNRG-Lithium-Report-Englisch.pdf,2024-05-31,p. 5
+Archived case citation,OBS_017,Sabi Star Lithium-Tantalum Mine,2024,Employment Direct,450.0,employees,Disputed,SRC_02,"Grand, Z. S. (2024). Report on the Socio-Economic and Environmental Impacts of Lithium Extraction in Zimbabwe. Harare: Centre for Natural Resource Governance (CNRG).",https://cnrgzim.org/wp-content/uploads/2025/09/Bericht-CNRG-Lithium-Report-Englisch.pdf,2024-05-31,p. 30 (fn 23) / p. 46
+Archived case citation,OBS_017,Sabi Star Lithium-Tantalum Mine,2024,Employment Direct,450.0,employees,Disputed,SRC_01,"Musasike, T., Radomski, J., Chidhawu, T., Mtegha, H., & Chinyanga, E. R. (2026). Leveraging Transition Mineral Extraction for Zimbabwe's Socioeconomic Development: The Case of Lithium. Boston University Global Development Policy Center.",https://www.bu.edu/gdp/files/2026/03/GCI-Zimbabwe-Lithium-2026-FIN.pdf,2026-03-05,p. 30 (fn 23) / p. 46
+Archived case citation,OBS_019,Sabi Star Lithium-Tantalum Mine,2026,Capex Planned Announced,244000000.0,USD,Single-source claim,SRC_11,"EnergyTrend. (2026, August 25). 3.2 Billion Yuan! Chengxin Lithium Plans to Build Lithium Sulfate Projects in Zimbabwe and Nigeria.",https://www.energytrend.com/news/20260825-52016.html,2026-08-25,Full article
+Archived case citation,OBS_020,Sandawana Lithium Mine,2023,Employment Direct,1000.0,employees,Disputed,SRC_02,"Grand, Z. S. (2024). Report on the Socio-Economic and Environmental Impacts of Lithium Extraction in Zimbabwe. Harare: Centre for Natural Resource Governance (CNRG).",https://cnrgzim.org/wp-content/uploads/2025/09/Bericht-CNRG-Lithium-Report-Englisch.pdf,2024-05-31,p. 22
+Archived case citation,OBS_022,Sandawana Lithium Mine,2025,Concentrate Production FY2025,73000.0,tonnes,Single-source claim,SRC_12,"Mapuranga, R. (2026, February 18). Sandawana Production to More Than Double as Mutapa Energy Unveils US$250 Million Concentrator, US$36 Million Infrastructure Drive. Mining Zimbabwe.",https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,2026-02-18,Full article
+Archived case citation,OBS_023,Sandawana Lithium Mine,2026,Ore Mined FY2026 Forecast,1800000.0,tonnes,Single-source claim,SRC_12,"Mapuranga, R. (2026, February 18). Sandawana Production to More Than Double as Mutapa Energy Unveils US$250 Million Concentrator, US$36 Million Infrastructure Drive. Mining Zimbabwe.",https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,2026-02-18,Full article
+Archived case citation,OBS_024,Sandawana Lithium Mine,2026,Concentrate Production FY2026 Forecast,162000.0,tonnes,Single-source claim,SRC_12,"Mapuranga, R. (2026, February 18). Sandawana Production to More Than Double as Mutapa Energy Unveils US$250 Million Concentrator, US$36 Million Infrastructure Drive. Mining Zimbabwe.",https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,2026-02-18,Full article
+Archived case citation,OBS_026,Sandawana Lithium Mine,2026,Capex Committed,250000000.0,USD,Single-source claim,SRC_12,"Mapuranga, R. (2026, February 18). Sandawana Production to More Than Double as Mutapa Energy Unveils US$250 Million Concentrator, US$36 Million Infrastructure Drive. Mining Zimbabwe.",https://miningzimbabwe.com/sandawana-production-to-more-than-double-as-mutapa-energy-unveils-us250-million-concentrator-us36-million-infrastructure-drive/,2026-02-18,Full article
