@@ -28,7 +28,7 @@ body{background:radial-gradient(at 5% 24%,#ffebdf,transparent 32rem),radial-grad
 <div class="filters" id="filters" hidden><label for="status">Production series</label><select id="status"><option value="all">All years</option><option value="published">Earlier published figures</option><option value="estimated">Estimates</option><option value="missing">Unavailable</option></select></div>
 <div class="visual" id="visual"></div><p class="detail" id="detail" aria-live="polite"></p><details class="data"><summary>View chart values as a list</summary><div class="chart" id="chart" aria-label="Chart values"></div></details>
 <p class="fine" id="release-label"></p><a class="download" href="research-data-2026-12-05.json" download>Download chart data ↓</a> · <a class="download" href="data-release.html">Sources and revisions ↗</a></section>
-<aside class="insight"><p class="kicker">Interpreting the evidence</p><h3 id="insight-title">Read estimates in context</h3><p id="insight-body">Select a view to see what its figures measure and where the evidence has limits.</p><a id="insight-link" href="docs/stage-22/methodology.md">Read the methods ↗</a><br><span class="tag" id="stage-link"></span><p><a href="spatial.html">Explore the QGIS spatial analysis →</a></p></aside></div>
+<aside class="insight"><p class="kicker">How to read this chart</p><h3 id="insight-title">Read estimates in context</h3><p id="insight-body">Select a view to see what its figures measure and where the evidence has limits.</p><a id="insight-link" href="data-release.html#dictionary">Read the data dictionary ↗</a><br><span class="tag" id="stage-link"></span><p><a href="spatial.html">Explore the QGIS spatial analysis →</a></p></aside></div>
 <section class="links" aria-label="Research workflow and sources"><div><h3><a href="./#stages">Research roadmap ↗</a></h3><p>Follow the project from source validation and SQL analysis to spatial work, discourse coding, Power BI, and planned hypothesis evaluation.</p></div><div><h3><a href="docs/stage-22/">Stage 22 public portfolio ↗</a></h3><p>Inspect the published charts, aggregate data, and methods behind the figures above.</p></div><div><h3><a href="#evidence">Explore the underlying records ↓</a></h3><p>Look up investment, processing, policy events, and evidence records with the original dashboard tools.</p></div></section>
 <section class="panel explorer" id="evidence" aria-labelledby="explorer-title"><p class="kicker">Detailed public records</p><h2 id="explorer-title">Evidence explorer</h2><p class="fine">The earlier public dataset has its own coverage and definitions. Its filtered counts may differ from the aggregate research summary above.</p><details id="embedded"><summary>Open the original evidence explorer here</summary><a href="evidence-explorer.html">Open the explorer in its own page ↗</a><div id="embed-frame"></div></details></section>
 <noscript><p>Interactive charts require JavaScript. <a href="docs/stage-22/">Open the public portfolio</a> or <a href="evidence-explorer.html">open the original explorer</a>.</p></noscript>
@@ -73,7 +73,7 @@ const page = {
     tag: 'Policy discourse', title: 'How is lithium development framed?',
     description: 'Theme frequencies in the coded public sample. Select a theme for its count.',
     heading: 'Look for counter-evidence',
-    explanation: 'The sample spans 10 actor labels and includes 5 excerpts flagged for counter-evidence. Theme frequency describes this coded sample. Use the original explorer to review policy events alongside it.',
+    explanation: 'The 22 excerpts span 10 actor labels and include five flagged for counter-evidence. The sample draws on corporate reports, government and parliamentary records, and university and civil-society research. Compare themes within this selected sample. The counts cannot estimate sector-wide prevalence.',
     stage: 'Stages 20–22'
   }
 };
@@ -221,7 +221,7 @@ function drawDiscourse(svg, rows) {
 function renderVisual(rows) {
   visual.replaceChildren();
   if (!rows.length) return;
-  const svg = svgItem(visual, 'svg', { viewBox: '0 0 565 270', role: 'group', 'aria-label': page[current].tag + ' chart' });
+  const svg = svgItem(visual, 'svg', { viewBox: '0 0 565 270', role: 'group', 'aria-label': page[current].tag + ' interactive chart. ' + page[current].description });
   const charts = { production: drawProduction, mines: drawMines, justice: drawJustice, discourse: drawDiscourse };
   charts[current](svg, rows);
 }
