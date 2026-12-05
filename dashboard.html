@@ -6,11 +6,19 @@
 <title>Research Dashboard | Zimbabwe Lithium Governance</title>
 <style>
 :root{--ink:#172a24;--green:#12332b;--deep:#0e2822;--muted:#4f6157;--paper:#f3f3e9;--card:#fffdf6;--line:#d4dacf;--lime:#dfefa6;--sage:#348369;font:16px/1.55 system-ui,sans-serif;color:var(--ink);background:var(--paper)}*{box-sizing:border-box}body{margin:0}a{color:inherit;text-underline-offset:.22em}button,select{font:inherit;color:inherit}button,select,summary{cursor:pointer}button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #ae6830;outline-offset:3px}.wrap{width:min(1240px,calc(100% - 2.5rem));margin:auto}.header,.hero{background:var(--deep);color:#fffdf6}.header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:65px;border-bottom:1px solid #536e60}.header a{font-weight:650}.header nav{display:flex;flex-wrap:wrap;gap:1rem;font-size:.9rem}.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:end;padding-block:clamp(2rem,5vw,4.5rem)}.kicker{font-size:.77rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#426650;margin:0 0 .7rem}.hero .kicker{color:var(--lime)}h1,h2,h3{margin:0;line-height:1.08}h1,h2{font-family:Georgia,serif;font-weight:500;letter-spacing:-.045em}h1{font-size:clamp(2.7rem,6vw,5rem)}h2{font-size:clamp(1.9rem,4.2vw,3rem)}h3{font-size:1.04rem}.hero p:last-child{color:#dce7dc;margin:0;max-width:48ch}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#bac9a4;border:1px solid #bac9a4;border-radius:10px;overflow:hidden;margin:1.3rem 0}.stats div{background:#e8f0c5;padding:clamp(.65rem,2vw,1.15rem)}.stats strong{display:block;font:clamp(1.45rem,3vw,2.2rem)/1 Georgia,serif}.stats span{display:block;font-size:.83rem;margin-top:.35rem}.views{display:flex;gap:.5rem;flex-wrap:wrap;margin:1.5rem 0 .85rem}.views button,.control,select{background:var(--card);border:1px solid #acbaae;border-radius:6px;padding:.55rem .8rem;font-weight:650}.views button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}.views button:hover:not([aria-pressed=true]),.control:hover{background:#e5eddf}.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(235px,1fr);gap:1rem}.panel,.insight,.links{padding:clamp(1rem,2.5vw,1.65rem);border:1px solid var(--line);border-radius:12px;background:var(--card)}.insight{background:#e5eddf}.tag{display:inline-block;margin-top:.85rem;font-size:.8rem;font-weight:700;color:#365e4e}.filters{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;margin:1rem 0}.filters label{font-size:.86rem;font-weight:700}.chart{display:grid;gap:.42rem;margin:.8rem 0}.row{display:grid;grid-template-columns:minmax(4.3rem,30%) minmax(1rem,1fr) max-content;gap:.65rem;align-items:center;text-align:left;border:1px solid transparent;background:transparent;border-radius:5px;padding:.24rem .36rem;font-size:.87rem;min-height:32px;width:100%}.row:hover,.row[aria-pressed=true]{background:#e8efe5;border-color:#b2c6b8}.track{display:block;background:#e5ebe0;border-radius:3px;height:.7rem;overflow:hidden}.bar{display:block;height:100%;background:var(--sage);width:var(--width)}.estimated{background:repeating-linear-gradient(135deg,#236750 0 4px,#a8c9af 4px 8px)}.label{overflow-wrap:anywhere}.value{font-variant-numeric:tabular-nums;font-weight:750}.detail{min-height:3em;margin:.65rem 0;font-size:.91rem}.fine{color:var(--muted);font-size:.88rem}.links{margin:1rem 0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.links p{margin:.35rem 0 0;font-size:.88rem;color:var(--muted)}.explorer{margin:1.2rem auto 2rem}.explorer summary{font-weight:750;padding:.4rem 0}.explorer iframe{width:100%;height:720px;border:1px solid var(--line);border-radius:8px;background:white;display:block;margin-top:1rem}.footer{padding-block:1rem 2rem}.download{display:inline-block;margin-top:.35rem;font-size:.88rem;font-weight:700}.skip{position:absolute;left:1rem;top:-8rem}.skip:focus{top:.6rem;background:white;padding:.4rem;z-index:3}.chart h3{margin:.5rem 0}.count{font-weight:750}.state{max-width:55ch}.insight p{margin:.6rem 0 1.2rem}@media(max-width:760px){.hero .wrap,.grid{grid-template-columns:1fr}.hero .wrap{gap:.85rem}.links{grid-template-columns:1fr}}@media(max-width:470px){.header .wrap{align-items:flex-start;flex-direction:column;padding-block:.7rem;gap:.25rem}.stats{grid-template-columns:repeat(2,1fr)}.row{gap:.35rem;grid-template-columns:minmax(4rem,38%) minmax(1rem,1fr) max-content}}
+:root{--paper:#f2eff9;--card:#fff;--ink:#241a38;--muted:#564b66;--line:#ded7ea;--deep:#170e31;--green:#49287b}
+body{background:radial-gradient(at 5% 24%,#ffebdf,transparent 32rem),radial-gradient(at 96% 47%,#e0e8ff,transparent 34rem),var(--paper)}
+.header .wrap{border-color:#675189}.header a{text-decoration:none}.header a:hover{text-decoration:underline}
+.hero{background:radial-gradient(ellipse at 90% 20%,#90406b,transparent 50%),linear-gradient(108deg,#170e31,#342056 73%,#54264f);position:relative;overflow:hidden}.hero .wrap{position:relative;align-items:center;padding-block:2.6rem;min-height:240px}.hero .kicker{color:#ffbe9f}.hero h1{font-family:system-ui,sans-serif;font-weight:800;letter-spacing:-.075em}.hero p:last-child{padding:.8rem 1rem;background:#231637b8;border-left:3px solid #ffb396;color:#f9ebf9}.facets{position:absolute;height:100%;width:65%;right:0;opacity:.45}
+.stats{background:none;border:0;gap:.8rem;overflow:visible}.stats div{background:#fff;border:1px solid var(--line);border-top:4px solid var(--tone);border-radius:11px;box-shadow:0 5px 18px #36215b11}.stats div:nth-child(1){--tone:#784de0}.stats div:nth-child(2){--tone:#ea765e}.stats div:nth-child(3){--tone:#328fc5}.stats div:nth-child(4){--tone:#c78829}.stats strong{font:780 clamp(1.45rem,3.3vw,2.5rem)/1.15 system-ui,sans-serif;letter-spacing:-.055em}
+.views button{border-color:#cec0e2;border-radius:999px}.views button:hover:not([aria-pressed=true]),.row:hover,.row[aria-pressed=true]{background:#efe6ff;border-color:#bc9ce5}.views button:before{content:"";display:inline-block;width:.63rem;height:.63rem;border-radius:50%;margin-right:.45rem;background:var(--tone)}[data-view=production]{--tone:#9e73fa}[data-view=mines]{--tone:#f38269}[data-view=justice]{--tone:#42a0db}[data-view=discourse]{--tone:#e0a147}
+.insight{background:linear-gradient(145deg,#f0e4ff,#ffedf2);align-self:start}.kicker,.tag,.download,.insight a{color:#603895}.filters select{border-color:#c5b5dd}.panel,.insight,.links{border-radius:15px;box-shadow:0 8px 24px #38294d0c}.visual{border:1px solid #e3d9f0;background:#f9f5ff;border-radius:12px;padding:.45rem}.visual:empty{display:none}.visual svg{display:block;width:100%;height:auto;font:15px system-ui;color:#534468}.visual text{fill:currentColor}.visual [role=button]{cursor:pointer;outline:none}.visual [role=button]:hover .mark,.visual [role=button]:focus-visible .mark,.visual [aria-pressed=true] .mark{filter:brightness(.77);stroke:#211535;stroke-width:2;paint-order:stroke fill}.key{font-size:.81rem;margin:.2rem .65rem .6rem;color:#54436b}.data summary{font-weight:700;font-size:.85rem;color:#603895}.chart{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,1fr) max-content;background:#f8f5fd;border-color:#eee6f6}.track{display:none}.detail{min-height:1.6em;color:#442b61}.footer{color:#523676}
+@media(max-width:760px){.hero .wrap{min-height:auto;gap:1rem}.facets{width:100%;opacity:.25}.chart{grid-template-columns:1fr}.stats{gap:.55rem}}
 </style>
 <body>
 <a class="skip" href="#main">Skip to dashboard</a>
 <header class="header"><div class="wrap"><a href="./">Zimbabwe Lithium Research</a><nav aria-label="Project navigation"><a href="./#stages">Research stages</a><a href="docs/stage-22/">Public portfolio</a><a href="#evidence">Evidence explorer</a></nav></div></header>
-<section class="hero"><div class="wrap"><div><p class="kicker">Zimbabwe Lithium Governance</p><h1>Research dashboard</h1></div><p>Follow Zimbabwe’s lithium production, compare evidence across four mines, and explore how communities, regulators, and companies appear in the research.</p></div></section>
+<section class="hero"><svg class="facets" viewBox="0 0 700 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M0 24V0H24" stroke="#a287d1" opacity=".32" fill="none"/></pattern></defs><path d="M0 0H700V260H0Z" fill="url(#grid)"/><g fill="none" stroke="#eaa0d2" stroke-width="1.4"><path d="m219 267 145-237 179-12 176 172-97 80-178-43ZM364 30l80 197L543 18l79 252M219 267 543 18l176 172-275 37-80-197 355 160M364 30l258 240M543 18 300 270l419-80"/></g><g fill="#ffc59e"><circle cx="364" cy="30" r="4"/><circle cx="543" cy="18" r="4"/><circle cx="444" cy="227" r="6"/></g></svg><div class="wrap"><div><p class="kicker">Zimbabwe Lithium Governance</p><h1>Research dashboard</h1></div><p>Follow Zimbabwe’s lithium production, compare evidence across four mines, and explore how communities, regulators, and companies appear in the research.</p></div></section>
 <main id="main" class="wrap">
 <div class="stats" aria-label="Public evidence at a glance"><div><strong id="production-stat">—</strong><span>2025 production estimate · tonnes of contained lithium</span></div><div><strong id="mine-stat">—</strong><span>Records across four mine cases</span></div><div><strong id="justice-stat">—</strong><span>Climate justice records</span></div><div><strong id="discourse-stat">—</strong><span>Coded discourse excerpts</span></div></div>
 <nav class="views" id="views" aria-label="Dashboard views">
@@ -18,7 +26,7 @@
 </nav>
 <div class="grid"><section class="panel" aria-labelledby="view-title"><p class="kicker" id="view-tag">National production</p><h2 id="view-title">How did production change?</h2><p class="fine" id="view-description">Loading the public research summary…</p>
 <div class="filters" id="filters" hidden><label for="status">Production series</label><select id="status"><option value="all">All years</option><option value="published">Earlier published figures</option><option value="estimated">Estimates</option><option value="missing">Unavailable</option></select></div>
-<div class="chart" id="chart" aria-label="Select a row to read its interpretation"></div><p class="detail" id="detail" aria-live="polite"></p>
+<div class="visual" id="visual"></div><p class="detail" id="detail" aria-live="polite"></p><details class="data"><summary>View chart values as a list</summary><div class="chart" id="chart" aria-label="Chart values"></div></details>
 <a class="download" href="docs/stage-22/summary.json" download>Download public summary data ↓</a></section>
 <aside class="insight"><p class="kicker">Interpreting the evidence</p><h3 id="insight-title">Read estimates in context</h3><p id="insight-body">Select a view to see what its figures measure and where the evidence has limits.</p><a id="insight-link" href="docs/stage-22/methodology.md">Read the methods ↗</a><br><span class="tag" id="stage-link"></span></aside></div>
 <section class="links" aria-label="Research workflow and sources"><div><h3><a href="./#stages">Research roadmap ↗</a></h3><p>Follow the project from source validation and SQL analysis to spatial work, discourse coding, Power BI, and planned hypothesis evaluation.</p></div><div><h3><a href="docs/stage-22/">Stage 22 public portfolio ↗</a></h3><p>Inspect the published charts, aggregate data, and methods behind the figures above.</p></div><div><h3><a href="#evidence">Explore the underlying records ↓</a></h3><p>Look up investment, processing, policy events, and evidence records with the original dashboard tools.</p></div></section>
@@ -42,7 +50,7 @@ const justiceFocus = {
 const page = {
   production: {
     tag: 'National production', title: 'How did production change?',
-    description: 'Tonnes of contained lithium. Striped bars are estimates. Select a year for its figure and status.',
+    description: 'Tonnes of contained lithium. Coral points show estimates. Select a year for its figure and status.',
     heading: 'Read estimates in context',
     explanation: 'The 2021–2025 figures are estimates in the public series. The 2026 value is unavailable. Keep national contained lithium separate from mine-level ore, concentrate, capacity, and exports.',
     stage: 'Stages 18, 21 and 22'
@@ -89,8 +97,131 @@ function displayRows() {
     return { label, amount, value: format.format(amount), detail: label + ' · ' + format.format(amount) + ' ' + unit + '. ' + context };
   });
 }
+const visual = document.getElementById('visual');
+const palette = ['#7847cd', '#c64d50', '#2d77b3', '#996011'];
+
+function svgItem(parent, tag, attributes, content) {
+  const item = document.createElementNS('http://www.w3.org/2000/svg', tag);
+  for (const [name, value] of Object.entries(attributes)) item.setAttribute(name, value);
+  if (content !== undefined) item.textContent = content;
+  parent.append(item);
+  return item;
+}
+
+function label(parent, x, y, value, options = {}) {
+  return svgItem(parent, 'text', { x, y, ...options }, value);
+}
+
+function pointGroup(svg, row, index) {
+  const group = svgItem(svg, 'g', { role: 'button', tabindex: 0, 'aria-pressed': 'false', 'aria-label': row.detail });
+  svgItem(group, 'title', {}, row.detail);
+  const activate = () => selectRow(elements.chart.querySelectorAll('button')[index], row);
+  group.addEventListener('click', activate);
+  group.addEventListener('keydown', event => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      activate();
+    }
+  });
+  return group;
+}
+
+function gridLines(svg, ticks, toY, formatTick) {
+  for (const tick of ticks) {
+    const y = toY(tick);
+    svgItem(svg, 'line', { x1: 52, x2: 550, y1: y, y2: y, stroke: '#ded4eb' });
+    label(svg, 44, y + 5, formatTick(tick), { 'text-anchor': 'end' });
+  }
+}
+
+function drawProduction(svg, rows) {
+  const x = row => 58 + (Number(row.label) - 2015) * 44;
+  const y = value => 225 - value / 30000 * 181;
+  gridLines(svg, [0, 10000, 20000, 30000], y, value => value ? value / 1000 + 'k' : '0');
+  const known = rows.filter(row => row.amount !== null);
+  const earlier = known.filter(row => row.type === 'published');
+  const estimated = known.filter(row => row.type === 'estimated');
+  const points = data => data.map(row => x(row) + ',' + y(row.amount)).join(' ');
+  if (known.length > 1) svgItem(svg, 'polygon', { points: x(known[0]) + ',225 ' + points(known) + ' ' + x(known.at(-1)) + ',225', fill: '#e9ddfa' });
+  if (earlier.length > 1) svgItem(svg, 'polyline', { points: points(earlier), fill: 'none', stroke: palette[0], 'stroke-width': 3 });
+  if (estimated.length) svgItem(svg, 'polyline', { points: points(earlier.length ? [earlier.at(-1), ...estimated] : estimated), fill: 'none', stroke: palette[1], 'stroke-width': 3, 'stroke-dasharray': '6 5' });
+  rows.forEach((row, index) => {
+    const group = pointGroup(svg, row, index);
+    const center = row.amount === null ? 217 : y(row.amount);
+    svgItem(group, 'circle', { cx: x(row), cy: center, r: 18, fill: 'transparent' });
+    if (row.amount === null) {
+      label(group, x(row), 222, '×', { 'text-anchor': 'middle', 'font-size': 22, class: 'mark' });
+    } else {
+      svgItem(group, 'circle', { cx: x(row), cy: center, r: 5, fill: palette[row.type === 'estimated' ? 1 : 0], class: 'mark' });
+      if (row.label === '2025') label(group, x(row), center - 12, row.value, { 'text-anchor': 'middle', 'font-weight': 800 });
+    }
+    label(group, x(row), 250, row.label.slice(2), { 'text-anchor': 'middle' });
+  });
+  const key = document.createElement('p');
+  key.className = 'key';
+  key.textContent = 'Purple · Earlier published figures    /    Coral dashed · Estimates    /    × Unavailable';
+  visual.append(key);
+}
+
+function drawMines(svg, rows) {
+  const y = value => 225 - value * 2.95;
+  gridLines(svg, [0, 20, 40, 60], y, value => value);
+  rows.forEach((row, index) => {
+    const x = 72 + index * 121;
+    const group = pointGroup(svg, row, index);
+    svgItem(group, 'rect', { x, y: y(row.amount), width: 73, height: 225 - y(row.amount), rx: 7, fill: palette[index], class: 'mark' });
+    label(group, x + 36.5, y(row.amount) - 9, row.value, { 'text-anchor': 'middle', 'font-weight': 800 });
+    label(group, x + 36.5, 250, row.label, { 'text-anchor': 'middle' });
+  });
+}
+
+function drawJustice(svg, rows) {
+  const total = rows.reduce((sum, row) => sum + row.amount, 0);
+  const radius = 76;
+  const circumference = 2 * Math.PI * radius;
+  let offset = 0;
+  rows.forEach((row, index) => {
+    const group = pointGroup(svg, row, index);
+    const length = circumference * row.amount / total;
+    const shade = [palette[0], palette[2], palette[1]][index];
+    const y = 85 + index * 45;
+    svgItem(group, 'circle', { cx: 151, cy: 133, r: radius, fill: 'none', stroke: shade, 'stroke-width': 28, 'stroke-dasharray': (length - 4) + ' ' + (circumference - length + 4), 'stroke-dashoffset': -offset, transform: 'rotate(-90 151 133)' });
+    svgItem(group, 'rect', { x: 284, y: y - 17, width: 240, height: 34, fill: 'transparent' });
+    svgItem(group, 'rect', { x: 295, y: y - 10, width: 14, height: 14, fill: shade, rx: 3, class: 'mark' });
+    label(group, 321, y + 2, row.label, { 'font-size': 18 });
+    label(group, 514, y + 2, row.value, { 'text-anchor': 'end', 'font-size': 18, 'font-weight': 800 });
+    offset += length;
+  });
+  label(svg, 151, 137, total, { 'text-anchor': 'middle', 'font-size': 42, 'font-weight': 800 });
+  label(svg, 151, 156, 'records', { 'text-anchor': 'middle' });
+}
+
+function drawDiscourse(svg, rows) {
+  rows.forEach((row, index) => {
+    const group = pointGroup(svg, row, index);
+    const y = 33 + index * 34;
+    const x = 272 + row.amount * 35;
+    const shade = index < 2 ? palette[0] : palette[2];
+    svgItem(group, 'rect', { x: 7, y: y - 15, width: 544, height: 30, fill: 'transparent' });
+    label(group, 14, y + 5, row.label);
+    svgItem(group, 'line', { x1: 272, x2: 532, y1: y, y2: y, stroke: '#e3d9ee' });
+    svgItem(group, 'line', { x1: 272, x2: x, y1: y, y2: y, stroke: shade, 'stroke-width': 3 });
+    svgItem(group, 'circle', { cx: x, cy: y, r: 7, fill: shade, class: 'mark' });
+    label(group, x + 15, y + 5, row.value, { 'font-weight': 800 });
+  });
+}
+
+function renderVisual(rows) {
+  visual.replaceChildren();
+  if (!rows.length) return;
+  const svg = svgItem(visual, 'svg', { viewBox: '0 0 565 270', role: 'group', 'aria-label': page[current].tag + ' chart' });
+  const charts = { production: drawProduction, mines: drawMines, justice: drawJustice, discourse: drawDiscourse };
+  charts[current](svg, rows);
+}
 function selectRow(button, row) {
   for (const item of elements.chart.querySelectorAll('button')) item.setAttribute('aria-pressed', String(item === button));
+  const index = [...elements.chart.querySelectorAll('button')].indexOf(button);
+  [...visual.querySelectorAll('[role=button]')].forEach((group, position) => group.setAttribute('aria-pressed', String(position === index)));
   elements.detail.textContent = row.detail;
 }
 function render() {
@@ -131,6 +262,7 @@ function render() {
     button.addEventListener('click', () => selectRow(button, row));
     elements.chart.append(button);
   }
+  renderVisual(rows);
 }
 const deepLink = new URLSearchParams(location.search).get('view');
 if (Object.hasOwn(page, deepLink)) current = deepLink;
@@ -173,3 +305,4 @@ start();
 </script>
 </body>
 </html>
+
