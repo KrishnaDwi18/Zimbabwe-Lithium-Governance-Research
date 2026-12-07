@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the version-specific Zenodo record when using these public data."
+title: "Zimbabwe Lithium Governance Research: Public Evidence Registry and Research Summary"
+type: dataset
+authors:
+  - family-names: Dwivedi
+    given-names: Krishnakant
+version: "1"
+date-released: 2026-12-05
+doi: 10.5281/zenodo.24866812
+url: "https://krishnadwi18.github.io/Zimbabwe-Lithium-Governance-Research/"
+repository-code: "https://github.com/KrishnaDwi18/Zimbabwe-Lithium-Governance-Research"

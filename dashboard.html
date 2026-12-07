@@ -296,12 +296,7 @@ async function start() {
   }
   const total = records => Object.values(records).reduce((sum, value) => sum + value, 0);
   const latest = data.production.filter(record => record.tonnes !== null).at(-1);
-  document.getElementById('production-stat').textContent = latest ? format.format(latest.tonnes) : '—';
-  if (latest) document.querySelector('#production-stat + span').textContent = latest.year + ' · tonnes of contained lithium · ' + latest.status;
   document.getElementById('release-label').textContent = 'Source snapshot ' + data.release.date + ' · ' + data.release.coverage.replace('Stage 22 research counts', 'Research evidence counts');
-  document.getElementById('mine-stat').textContent = format.format(total(data.mine_records));
-  document.getElementById('justice-stat').textContent = format.format(total(data.justice_records));
-  document.getElementById('discourse-stat').textContent = format.format(data.discourse.excerpts);
   render();
 }
 start();
