@@ -20,7 +20,13 @@ This interdisciplinary research project combines international political economy
 
 The project is aligned with my doctoral research:
 
-**Green Extractivism and Climate Justice: A Case Study of Lithium Governance in Zimbabwe (2015–2026).**
+**Lithium Extraction and Climate Justice in Zimbabwe: A Study of the Global Green Energy Transition, 2015–2026.**
+
+## Research progress
+
+The public release includes source-checked national production figures and selected evidence from four mines. Chapter 2 is in progress, covering the production baseline, changes in ownership, and the 2022–2023 export rules.
+
+The next tasks are to trace actual processing and shipments at each mine, check enforcement and domestic benefits using mine-level records, and prepare 2027 fieldwork subject to ethics approval and local permissions. [Read the research update](https://krishnadwi18.github.io/Zimbabwe-Lithium-Governance-Research/#progress).
 
 ## Mining Case Studies
 
